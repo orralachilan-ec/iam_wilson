@@ -1,0 +1,175 @@
+<!Doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>travel slider</title>
+    <link rel="stylesheet" href="estilos.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+      <div class="logo"> DESTINO TURISTICO</div>  
+      <nav>
+      	<a href="index.html">inicio</a>
+      	<a href="viajes.html">viajes</a>
+      	<a href="contactos.html">contactos</a>
+      </nav>
+</header>
+
+<section class="slider">
+	  <div class="slide active"
+	  style="background-image: url('https://d3rr2gvhjw0wwy.cloudfront.net/uploads/activity_headers/71193/900x600-1-50-a9884c5752928a4fbc53a9af4785c03b.jpg') ;">
+		
+    <div class="contenido">
+    <span>Salango</span>
+
+    <h1>Isla Salango</h1>
+    <p>La Isla Salango es un santuario natural de un kilómetro cuadrado protegido dentro del Parque Nacional Machalilla, en la provincia de Manabí, Ecuador. Se ubica justo al frente de la comunidad pesquera de Salango y destaca por su espectacular biodiversidad marina, acantilados imponentes y su enorme valor arqueológico precolombino.</p>
+
+    <button onclick="window.location.href='https://gadsalango.gob.ec/'">descubrir destino</button>
+	</div>
+</div>
+     
+
+
+	  <div class="slide"
+	  style="background-image: url('https://www.metropolitan-touring.com/wp-content/uploads/2024/07/galapagos-landscape-v3-1024x576.webp');">
+		
+    <div class="contenido">
+    <span>Galápagos</span>
+
+    <h1>Las Islas Galápagos</h1>
+
+    <p>Las Islas Galápagos constituyen el destino turístico más famoso de Ecuador y uno de los santuarios de vida silvestre más importantes del planeta. Este archipiélago volcánico, ubicado a unos 1,000 kilómetros de la costa continental, destaca porque sus animales evolucionaron sin grandes depredadores, lo que permite interactuar con ellos a muy corta distancia.</p>
+
+    <button onclick="window.location.href='https://www.igepn.edu.ec/islas-galapagos'">descubrir destino</button>
+	</div>
+</div>
+    
+
+
+
+	  <div class="slide "
+	  style="background-image: url('https://www.turisec.com/wp-content/uploads/2023/11/sombreritos-1.jpg);">
+		
+    <div class="contenido">
+    <span>Parque Nacional Machalilla</span>
+
+    <h1>Sendero Ecológico El Sombrerito</h1>
+    
+    <p>El Sendero Ecológico El Sombrerito es una ruta de aventura costera ubicada en la parroquia Machalilla, dentro del Parque Nacional Machalilla (a solo 15 minutos al norte de Puerto López). Este cabo rocoso debe su nombre a un islote contiguo cuya silueta asemeja un sombrero asomando sobre el mar.</p>
+
+    <button  onclick="window.location.href='https://www.rutadelsol.com.ec/parque-nacional-machalilla/'">descubrir destino</button>
+	</div>
+</div>
+</section>      
+
+<div class="miniaturas">
+
+    <div class="card active">
+        <img src="https://d3rr2gvhjw0wwy.cloudfront.net/uploads/activity_headers/71193/900x600-1-50-a9884c5752928a4fbc53a9af4785c03b.jpg">
+        <h3>Salango</h3>
+    </div>
+    
+    <div class="card">
+         <img src="https://images.ctfassets.net/wv75stsetqy3/01FmztyA510VD0GuyROIQI/9e50acc29e1b943b0d61b4edd753dfa4/migrated-EOUeja-_div_Missing_description__div_?w=1800&h=600&q=60&fit=fill&fm=webp">
+        <h3>Galapagos</h3>
+    </div>
+
+    <div class="card">
+         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQcuoOdeWLK_srEl0UsmqPTEZ7YRrlsZD0yw&s">
+        <h3>Machalilla</h3>
+    </div>
+    </div>
+
+    </div>
+       <div class="controles">
+        <button id="anterior">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button id="siguiente">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <script>
+        const slides=document.querySelectorAll(".slide");
+        const cards=document.querySelectorAll(".card");
+
+        const siguiente=document.getElementById("siguiente");
+        const anterior=document.getElementById("anterior");
+
+         let indice =0;
+
+        function mostrarSlide(i) {
+           slides.forEach(slide =>
+              slide.classList.remove("active")
+            );
+
+           cards.forEach(card =>
+            card.classList.remove("active")
+            );
+
+           slides[i].classList.add("active")
+           cards[i].classList.add("active")
+        }
+
+        siguiente.addEventListener("click",()=>{
+
+            indice++;
+
+            if(indice >= slides.length){
+                indice = 0;
+            }
+
+            mostrarSlide(indice);
+        });
+        anterior.addEventListener("click",()=>{
+
+             indice--;
+
+            if(indice < 0){
+                indice = slides.length - 1;
+            }
+
+            mostrarSlide(indice);
+        });
+
+        cards.forEach((card, i)=>{
+            card.addEventListener("click", ()=>{
+
+                indice = i;
+
+                mostrarSlide(indice);
+            });
+        });
+
+
+       /*cambio automatico cada 5 segundos */
+
+        setInterval(()=>{
+
+            indice++
+
+            if(indice >= slides.length){
+                indice =0;
+            }
+
+            mostrarSlide(indice);
+        }, 3000);
+
+    </script>
+     
+</body>
+
+
+</html>
+</body>
+</html>
+
+

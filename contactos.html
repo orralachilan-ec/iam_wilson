@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto - Explora Manabí</title>
+<style>
+/* ===========================
+   RESET
+=========================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#eef7ff,#dcefff);
+    color:#333;
+}
+
+/* ===========================
+   ENCABEZADO
+=========================== */
+header{
+background:#08213d;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+color:white;
+position:sticky;
+top:0;
+}
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:bold;
+}
+
+header h1{
+    font-size:48px;
+    letter-spacing:1px;
+}
+
+header p{
+    margin-top:15px;
+    font-size:18px;
+    opacity:.9;
+}
+
+/* ===========================
+   CONTENEDOR
+=========================== */
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:55px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:35px;
+}
+
+/* ===========================
+   TARJETAS
+=========================== */
+.formulario,
+.info{
+    background:#ffffff;
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+    transition:.4s;
+}
+
+.formulario:hover,
+.info:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,.18);
+}
+
+/* ===========================
+   TITULOS
+=========================== */
+h2{
+    color:#004e92;
+    margin-bottom:25px;
+    border-left:6px solid #00b4d8;
+    padding-left:12px;
+}
+
+/* ===========================
+   FORMULARIO
+=========================== */
+label{
+    display:block;
+    margin-top:18px;
+    margin-bottom:8px;
+    font-weight:600;
+    color:#444;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:14px;
+    border:2px solid #d9e4ec;
+    border-radius:12px;
+    font-size:16px;
+    background:#f8fbfd;
+    transition:.3s;
+}
+
+input:focus,
+textarea:focus{
+    outline:none;
+    border-color:#00b4d8;
+    background:#fff;
+    box-shadow:0 0 10px rgba(0,180,216,.25);
+}
+
+textarea{
+    resize:vertical;
+}
+
+/* ===========================
+   BOTON
+=========================== */
+button{
+    width:100%;
+    margin-top:25px;
+    padding:15px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(90deg,#00b4d8,#0077b6);
+    color:#fff;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.03);
+    background:linear-gradient(90deg,#0077b6,#023e8a);
+    box-shadow:0 10px 20px rgba(0,119,182,.35);
+}
+
+/* ===========================
+   INFORMACION
+=========================== */
+.info p{
+    margin:15px 0;
+    line-height:1.7;
+    font-size:17px;
+    border-bottom:1px solid #eee;
+    padding-bottom:8px;
+}
+
+/* ===========================
+   MAPA
+=========================== */
+iframe{
+    width:100%;
+    height:280px;
+    border:none;
+    border-radius:15px;
+    margin-top:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+footer{
+    margin-top:50px;
+    background:#000428;
+    color:#fff;
+    text-align:center;
+    padding:25px;
+    font-size:15px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media(max-width:768px){
+
+    header h1{
+        font-size:34px;
+    }
+
+    header p{
+        font-size:16px;
+    }
+
+    .container{
+        width:95%;
+        gap:20px;
+    }
+
+    .formulario,
+    .info{
+        padding:25px;
+    }
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+      <div class="logo"> DESTINO TURISTICO</div>  
+      <nav>
+        <a href="index.html">inicio</a>
+        <a href="viajes.html">viajes</a>
+        <a href="contactos.html">contactos</a>
+      </nav>
+</header>
+<header>
+    <h1>Contáctanos</h1>
+    <p>Que los caminos sean largos y las experiencias sean inolvidables.</p>
+</header>
+
+<div class="container">
+
+    <div class="formulario">
+        <h2>Envíanos un mensaje</h2>
+
+        <form>
+            <label>Nombre</label>
+            <input type="text" placeholder="Ingresa tu nombre">
+
+            <label>Correo electrónico</label>
+            <input type="email" placeholder="correo@ejemplo.com">
+
+            <label>Teléfono</label>
+            <input type="tel" placeholder="0999999999">
+
+            <label>Mensaje</label>
+            <textarea rows="6" placeholder="Escribe tu consulta..."></textarea>
+
+            <button type="submit">Enviar mensaje</button>
+        </form>
+    </div>
+
+    <div class="info">
+        <h2>Información de contacto</h2>
+
+        <p>📍 Dirección: Puerto López, Manabí - Ecuador</p>
+
+        <p>📞 Teléfono: +593 99 123 4567</p>
+
+        <p>📧 Correo: contacto@exploramanabi.com</p>
+
+        <p>🕒 Horario:</p>
+        <p>Lunes a Viernes: 08:00 - 17:00</p>
+        <p>Sábados: 09:00 - 13:00</p>
+
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18..."
+            loading="lazy">
+        </iframe>
+
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Explora Manabí | Todos los derechos reservados
+</footer>
+
+</body>
+</html>

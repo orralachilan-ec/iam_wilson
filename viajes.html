@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>VIAJES| destinos turisticos</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#f5f7fa;
+}
+
+header{
+background:#08213d;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+color:white;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:bold;
+}
+
+.hero{
+height:85vh;
+background:url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.overlay{
+background:rgba(0,0,0,.55);
+padding:50px;
+color:white;
+text-align:center;
+border-radius:15px;
+}
+
+.overlay h1{
+font-size:60px;
+margin:20px;
+}
+
+.overlay p{
+font-size:20px;
+}
+
+.boton{
+display:inline-block;
+margin-top:25px;
+background:#0d6efd;
+padding:15px 35px;
+text-decoration:none;
+color:white;
+border-radius:8px;
+}
+
+.info{
+padding:60px 10%;
+background:white;
+text-align:center;
+}
+
+.info h2{
+color:#0d6efd;
+margin-bottom:20px;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.card{
+width:340px;
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card h3{
+margin:15px;
+color:#0d6efd;
+}
+
+.card p{
+padding:0 15px;
+text-align:justify;
+}
+
+.precio{
+font-size:32px;
+color:#198754;
+margin:15px;
+font-weight:bold;
+}
+
+table{
+width:90%;
+margin:15px auto;
+border-collapse:collapse;
+}
+
+table td{
+padding:8px;
+border-bottom:1px solid #ddd;
+}
+
+button{
+background:#0d6efd;
+color:white;
+border:none;
+padding:12px 30px;
+margin:20px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.servicios{
+padding:60px;
+background:#eef5fb;
+text-align:center;
+}
+
+.iconos{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+margin-top:35px;
+}
+
+.item{
+width:220px;
+background:white;
+padding:30px;
+border-radius:10px;
+}
+
+.item i{
+font-size:45px;
+color:#0d6efd;
+margin-bottom:15px;
+}
+
+footer{
+background:#08213d;
+color:white;
+padding:35px;
+text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+      <div class="logo"> DESTINO TURISTICO</div>  
+      <nav>
+        <a href="index.html">inicio</a>
+        <a href="viajes.html">viajes</a>
+        <a href="contactos.html">contactos</a>
+      </nav>
+</header>
+<header>
+
+<h2>🌴 Explora Manabí</h2>
+
+<nav>
+
+<a href="#">Inicio</a>
+
+<a href="#destinos">Destinos</a>
+
+<a href="#servicios">Servicios</a>
+
+<a href="#">Contacto</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="overlay">
+
+<h4>TURISMO ECUADOR</h4>
+
+<h1>Descubre Puerto López</h1>
+
+<p>
+Conoce los mejores paisajes de Manabí con nuestros tours turísticos.
+</p>
+
+<a href="#destinos" class="boton">
+Ver destinos
+</a>
+
+</div>
+
+</section>
+
+<section class="info">
+
+<h2>¿Por qué viajar con nosotros?</h2>
+
+<p>
+Organizamos recorridos seguros, cómodos y con guías especializados para que disfrutes al máximo tu experiencia.
+</p>
+
+</section>
+
+<section id="destinos">
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOrulsvfSdYk76p0F1lHBwHLMZg8iu1A6_t4CLu_u8KQ&s=10">
+
+<h3>ISLA SALANGO</h3>
+
+<p>
+ Vive una experiencia inolvidable visitando la Isla Salango,
+        ubicada en la costa de Manabí. Disfruta de playas de aguas
+        cristalinas, snorkel, observación de peces tropicales,
+        aves marinas y un recorrido en lancha por el Parque Nacional
+        Machalilla.
+</p>
+
+<div class="precio">$35</div>
+
+<table>
+
+<tr><td>🚐 Transporte</td><td>$10</td></tr>
+
+<tr><td>🚤 Lancha</td><td>$10</td></tr>
+
+<tr><td>🥤 Refrigerio</td><td>$5</td></tr>
+
+<tr><td>🧑‍💼 Guía</td><td>$5</td></tr>
+
+<tr><td>🎟 Entrada</td><td>$5</td></tr>
+
+<tr style="font-weight:bold;">
+<td>Total</td><td>$35</td>
+</tr>
+
+</table>
+
+ <button onclick="window.location.href='contactos.html'">reservar</button>
+        
+
+
+</div>
+
+<div class="card">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdnzoiBCqHYqANagpLw6VS5ZHJ0QgUHswVE5NZ3x8T5g&s=10">
+
+<h3>ISLA GALAPAGOS</h3>
+
+<p>
+Descubre la belleza natural de las Islas Galápagos, uno de los
+        destinos más importantes del mundo. Disfruta de playas de arena
+        blanca, fauna única como tortugas gigantes, iguanas marinas y
+        lobos marinos, además de actividades de snorkel y recorridos
+        guiados por sus parques naturales.
+    </p>
+
+<div class="precio">$25</div>
+
+<table>
+
+<tr><td>🚐 Transporte</td><td>$8</td></tr>
+
+<tr><td>🍽 Almuerzo</td><td>$8</td></tr>
+
+<tr><td>🧑‍💼 Guía</td><td>$4</td></tr>
+
+<tr><td>🥤 Bebida</td><td>$2</td></tr>
+
+<tr><td>🎟 Actividades</td><td>$3</td></tr>
+
+<tr style="font-weight:bold;">
+<td>Total</td><td>$25</td>
+</tr>
+
+</table>
+
+<button>Reservar</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEb3nT9TcFu-uRkoqsN4ofLPRv8IXvwdBVHtwvIe5q8w&s=10">
+
+<h3>EL SOMBRERITO</h3>
+
+<p>
+Disfruta de una aventura en El Sombrerito, un hermoso atractivo
+        natural de la costa ecuatoriana. Realiza un recorrido en lancha,
+        observa formaciones rocosas, aves marinas y disfruta de paisajes
+        únicos ideales para fotografías y relajación.
+</p>
+
+<div class="precio">$20</div>
+
+<table>
+
+<tr><td>🚐 Transporte</td><td>$8</td></tr>
+
+<tr><td>🏖 Acceso</td><td>$2</td></tr>
+
+<tr><td>🥤 Refrigerio</td><td>$4</td></tr>
+
+<tr><td>🧑‍💼 Guía</td><td>$3</td></tr>
+
+<tr><td>🏐 Actividades</td><td>$3</td></tr>
+
+<tr style="font-weight:bold;">
+<td>Total</td><td>$20</td>
+</tr>
+
+</table>
+
+<button>Reservar</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="servicios" id="servicios">
+
+<h2>¿Qué incluyen nuestros tours?</h2>
+
+<div class="iconos">
+
+<div class="item">
+<i class="fa-solid fa-bus"></i>
+<h3>Transporte</h3>
+<p>Viajes cómodos y seguros.</p>
+</div>
+
+<div class="item">
+<i class="fa-solid fa-utensils"></i>
+<h3>Alimentación</h3>
+<p>Comida típica manabita.</p>
+</div>
+
+<div class="item">
+<i class="fa-solid fa-person-hiking"></i>
+<h3>Guías</h3>
+<p>Personal capacitado.</p>
+</div>
+
+<div class="item">
+<i class="fa-solid fa-camera"></i>
+<h3>Fotografía</h3>
+<p>Lugares ideales para recuerdos inolvidables.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>Explora Manabí</h2>
+
+<p>
+Salango • Puerto López • Puerto Rico
+</p>
+
+<p>
+© 2026 Todos los derechos reservados.
+</p>
+
+</footer>
+
+</body>
+</html>
